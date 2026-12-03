@@ -1,12 +1,17 @@
 # 🏏 PitchIQ — IPL Cricket Analytics Platform
 
 An end-to-end data science project on **Indian Premier League** cricket — from
-raw ball-by-ball data all the way to a deployed, interactive web app that
-predicts the live win probability of a match.
+raw ball-by-ball data all the way to an interactive web app that predicts the
+live win probability of a chase.
 
-> Built as a portfolio project to demonstrate the full data science lifecycle:
-> data engineering, exploratory analysis, statistics, machine learning, and
-> deployment.
+**296K deliveries · 1,243 matches · 19 seasons · 10 analytics pages · ROC-AUC 0.875**
+
+![PitchIQ Command Center](assets/screens/command-center.jpg)
+
+The win predictor turns the model into a live chase gauge — here Kolkata need
+85 off 36 with 7 wickets in hand, and the model puts them at 21.3%:
+
+![PitchIQ Win Predictor](assets/screens/win-predictor.jpg)
 
 ---
 
